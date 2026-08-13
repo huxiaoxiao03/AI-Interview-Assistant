@@ -1,0 +1,16 @@
+fastapi>=0.141,<1.0
+uvicorn>=0.52,<1.0
+SQLAlchemy>=2.0.44,<2.1
+greenlet>=3.2
+aiomysql>=0.2.2
+PyMySQL>=1.1.1
+cryptography>=45.0
+alembic>=1.16,<2.0
+pydantic>=2.13,<3
+pydantic-settings>=2.8,<3
+PyJWT>=2.10,<3
+bcrypt>=4.3,<5
+httpx>=0.28,<0.29
+openai>=1.70,<3
+python-multipart>=0.0.20
+email-validator>=2.2
